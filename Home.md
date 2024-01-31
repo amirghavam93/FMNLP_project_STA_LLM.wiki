@@ -1,0 +1,6 @@
+![FMNLP_final_report_Ghavam 2-1](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/efda6bce-e7fc-47ee-bd64-0ec3314b7ee0)
+![FMNLP_final_report_Ghavam 2-2](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/bdac0a51-4010-434a-8fb1-d74cf8d0967f)
+![FMNLP_final_report_Ghavam 2-3](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/4be5aa5e-e7f2-47ba-819c-dd5126471bea)
+![FMNLP_final_report_Ghavam 2-4](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/01356070-014f-4a71-8bc8-3d246bfb99f2)
+![FMNLP_final_report_Ghavam 2-5](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/87915c5b-d551-4d08-8182-2fc80186bd95)
+![FMNLP_final_report_Ghavam 2-6](https://github.com/amirghavam93/FMNLP_project_STA_LLM/assets/75758162/a9371f1f-a508-4687-a7bf-2a745377ec0b)
